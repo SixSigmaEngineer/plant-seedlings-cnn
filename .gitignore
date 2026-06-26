@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+# Data / model artifacts
+*.h5
+*.keras
+*.joblib
+*.pkl
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+*.npy

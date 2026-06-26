@@ -1,0 +1,9 @@
+The CNN notebook needs `images.npy` (4,750 images, ~220 MB) in this folder.
+
+It is intentionally git-ignored (too large for GitHub's 100 MB limit), so it is
+NOT included in the repo. To run the notebook locally, copy your existing file:
+
+  from:  AI Degree Texas/Project 6/images.npy
+  to:    plant-seedlings-cnn/data/images.npy
+
+Labels.csv is already included.
